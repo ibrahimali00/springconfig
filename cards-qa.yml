@@ -1,0 +1,14 @@
+
+
+
+build:
+  version : "2.0"
+
+cards:
+  message: "Welcome to EazyBank [cards] related QA APIs "
+  contactDetails:
+    name: "mahmoud ibrahim - QA Lead"
+    email: "mahmoudIbrhaimQA@eazybank.com"
+  onCallSupport:
+    - (666) 256-3785
+    - (666) 734-8371

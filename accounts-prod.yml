@@ -1,0 +1,12 @@
+
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to EazyBank accounts related PROD APIs "
+  contactDetails:
+    name: "ayisha ibrahim - Product Owner"
+    email: "ayishAliOwner@eazybank.com"
+  onCallSupport:
+    - (777) 392-4829
+    - (777) 392-0384
