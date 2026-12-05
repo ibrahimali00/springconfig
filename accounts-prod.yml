@@ -3,7 +3,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to EazyBank accounts related prod testing rabbitmq APIs "
+  message: "Welcome to EazyBank accounts related prod testing rabbitmq2222 APIs "
   contactDetails:
     name: "ayisha ibrahim - Product Owner"
     email: "ayishAliOwner@eazybank.com"
